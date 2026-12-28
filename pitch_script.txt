@@ -1,0 +1,16 @@
+3-MINUTE DEMO + PITCH SCRIPT — LOCALAI
+
+[0:00–0:25 | Opening]
+Good morning. Universities handle a lot of sensitive information: curriculum documents, internal policies, student records and research material. Staff and students often need quick answers, but uploading documents to an external AI service can create privacy and governance concerns.
+
+[0:25–1:10 | Demo]
+This is LocalAI, a private document assistant. I upload a public curriculum PDF and ask a question such as: “Which subjects introduce machine learning?” The assistant searches relevant pages, prepares an answer using the local language model, and displays the page evidence so the user can verify it. If the document does not contain the answer, it is designed to say that the answer is not available instead of guessing.
+
+[1:10–1:55 | Why on-device AI]
+The key difference is where processing happens. In a cloud AI service, document content may need to travel to an external server. With on-device AI, the model runs on the university's own computer. That can reduce data exposure, support work during limited connectivity, and give the institution more control over its documents. It does not automatically guarantee security: universities still need device encryption, access controls, backups and responsible data policies.
+
+[1:55–2:35 | Business value]
+A university could use this pattern for curriculum navigation, policy lookup, faculty handbooks and approved knowledge bases. Staff spend less time searching long PDFs. Students get answers with page references. IT teams can keep approved documents within their managed environment.
+
+[2:35–3:00 | Close]
+LocalAI is a prototype, not a finished enterprise product. The next step is to test it with real university users, measure answer quality and latency, add stronger document permissions, and evaluate it on institution-approved hardware. The promise is simple: useful AI assistance with greater control over where institutional information is processed. Thank you.

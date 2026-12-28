@@ -1,0 +1,13 @@
+SUBMISSION STATUS / HONESTY CHECKLIST
+
+[ ] Run app.py successfully on the target laptop.
+[ ] Download the model and verify the model is under 4B parameters.
+[ ] Upload a public 40+ page text-based PDF.
+[ ] Ask questions and verify that displayed page evidence supports each answer.
+[ ] Run all 25 questions with top_k=3.
+[ ] Change only top_k to 5 and repeat the same 25 questions.
+[ ] Fill accuracy, average response time, process RAM and hallucination rate from actual observations.
+[ ] Investigate and document the three worst failures.
+[ ] Verify public evidence for all 25 universities; replace preliminary scores where needed.
+[ ] Record a real 3-minute demo. Do not submit this script as if it were a recording.
+[ ] Complete actual time spent in tools_time_week1.txt.

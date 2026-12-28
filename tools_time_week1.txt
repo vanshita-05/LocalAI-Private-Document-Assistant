@@ -1,0 +1,25 @@
+TOOLS, TIME SPENT, AND WEEK-ONE PLAN
+
+Tools used:
+- Python 3.11 for application logic.
+- GPT4All as the local inference runtime.
+- Phi-3 Mini Instruct Q4 GGUF (3.8B parameters) as the intended local model.
+- Streamlit for the user interface.
+- PyPDF for extracting PDF text and page numbers.
+- Scikit-learn TF-IDF and cosine similarity for local retrieval.
+- psutil and time.perf_counter for process RAM and response-time measurements.
+- Pandas and Excel/CSV for evaluation and university scoring.
+
+Time spent:
+Record actual time spent before submission: ______ hours/minutes.
+Do not estimate or claim that tests were completed if they were not.
+
+What I would build in week one:
+1. Confirm reproducible installation on a clean Windows/Linux laptop and pin tested dependency versions.
+2. Test with a university-approved 40+ page document and create a reviewed question-answer benchmark.
+3. Add chunking with overlap, stronger retrieval, and explicit source-grounded answer checks.
+4. Run repeatable baseline/changed experiments and report accuracy, abstention and hallucination rates with measured latency and RAM.
+5. Add user roles, local document storage controls, audit logs and a clear deletion process.
+6. Interview faculty, students and IT/security staff to select the highest-value campus use case.
+
+This is a prototype. Complete the blanks and report only measurements observed on the actual laptop.
